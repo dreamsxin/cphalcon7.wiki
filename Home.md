@@ -1,6 +1,8 @@
-欢迎来到 Phalcon7 中文 wiki！
+# 欢迎来到 Phalcon7 中文 wiki！
 
 开发 QQ 群号：9970484
+
+## [捐贈名單（Donation）](https://github.com/dreamsxin/cphalcon/blob/master/DONATE.md)
 
 常用链接:
 
@@ -21,4 +23,3 @@
 **其它**
 * [新的特性请求（NFR）](https://github.com/dreamsxin/cphalcon/wiki/新的特性请求（NFR）)
 * [生成回溯跟踪（Generating a backtrace）](https://github.com/dreamsxin/cphalcon/wiki/生成回溯跟踪（Generating a backtrace）)
-* [捐赠（Donation）] (https://github.com/dreamsxin/cphalcon/wiki/捐赠（Donation）)
