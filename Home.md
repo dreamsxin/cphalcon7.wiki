@@ -2,7 +2,7 @@
 
 开发 QQ 群号：9970484
 
-## [捐贈名單（Donation）](https://github.com/dreamsxin/cphalcon/blob/master/DONATE.md)
+## [捐贈名單（Donation）](https://github.com/dreamsxin/cphalcon7/blob/master/DONATE.md)
 
 常用链接:
 
@@ -15,9 +15,9 @@
 * [Stack Overflow #phalcon](http://stackoverflow.com/questions/tagged/phalcon)
 
 **文档**
-* [英文文档](http://docs.phalconphp.com/en/latest/index.html)
-* [中文文档](http://docs.phalconphp.com/zh/latest/index.html)
-* [内核API文档](http://internals.phalconphp.com/en/latest/index.html)
+* [文档](http://www.myleftstudio.com/)
+* [入门](https://github.com/dreamsxin/cphalcon7/blob/develop/docs/Phalcon.md)
+* [API](http://www.myleftstudio.com/api/)
 * [例子](https://github.com/phalcon/cphalcon/wiki/Phalcon-Framework-Examples)
 
 **其它**
