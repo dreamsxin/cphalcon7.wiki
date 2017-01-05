@@ -3,7 +3,7 @@
  Name           |  Class                             |  Details            	                   | Time required
 ----------------|------------------------------------|---------------------------------------------|--------------
 命令行选项        | `Phalcon\CLI\Option`               |  方便命令行程序设置与解析选项                    | 1 weeks
-进程通讯         | `Phalcon\Interprocess\SharedMemory` |  共享内存                                    | 1 weeks
+进程通讯         | `Phalcon\Process\SharedMemory`      |  共享内存                                    | 1 weeks
 AVL树           | `Phalcon\Intrusive\Avltree`         |  -                                          | 1 weeks
 Socket 服务      | `Phalcon\Socket\Server`            |  强化                                        | 5 weeks
 图形基类         | `Phalcon\Graphics`                  |  图形生成类                                   | 1 days
