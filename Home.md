@@ -1,7 +1,7 @@
 # 欢迎来到 Phalcon7 中文 wiki！
 
 * [Roadmap](https://github.com/dreamsxin/cphalcon7/wiki/Roadmap)
-* [捐贈名單（Donation）](https://github.com/dreamsxin/cphalcon7/blob/master/DONATE.md)
+* [捐贈（Donation）](https://github.com/dreamsxin/cphalcon7/blob/master/DONATE.md)
 
 **QQ VIP 群号**
 * 捐赠者可进入 9970484
