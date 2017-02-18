@@ -10,7 +10,6 @@ Socket 服务      | `Phalcon\Socket\Server`            |  强化               
 图形颜色         | `Phalcon\Graphics\Color`            |  -                                          | 1 days
 验证码           | `Phalcon\Chart\Captcha`            |  强化                                        | 5 weeks
 二维码           | `Phalcon\Chart\Qrcode`             |  增加特效                                     | 5 weeks
-MongoDB         | `Phalcon\Db\Adapter\Mongo`         |  MongoDB 数据库操作                           | 6 weeks
 
 已完成的功能：
 
