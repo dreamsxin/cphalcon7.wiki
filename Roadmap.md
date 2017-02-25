@@ -18,3 +18,5 @@ Socket 服务      | `Phalcon\Socket\Server`            |  强化               
 ----------------|------------------------------------|---------------------------------------------|--------------
 进程通讯         | `Phalcon\Process\SharedMemory`      |  共享内存                                    | 1 weeks
 AVL树           | `Phalcon\Intrusive\Avltree`         |  -                                          | 1 weeks
+B+tree存储      | `Phalcon\Storage\Btree`             |  -                                          | 1 weeks
+WiredTiger存储  | `Phalcon\Storage\WiredTiger`        |  -                                          | 1 weeks
