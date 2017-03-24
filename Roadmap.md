@@ -2,8 +2,7 @@
 
  Name            |  Class                              |  Details            	                     | Time required
 -----------------|-------------------------------------|---------------------------------------------|--------------
-Http Server       | `Phalcon\Server\Http`              |  解析数据到 $_POST、$_SERVER 等全局         | 5 weeks
-TCP Server       | `Phalcon\Server\Http`               |  -                                          | 1 weeks
+Http Server      | `Phalcon\Server\Http`               |  解析数据到 $_POST、$_SERVER 等全局         | 5 weeks
 命令行选项       | `Phalcon\CLI\Option`                |  方便命令行程序设置与解析选项               | 1 weeks
 Socket 服务      | `Phalcon\Socket\Server`             |  强化                                       | 1 weeks
 图形基类         | `Phalcon\Graphics`                  |  图形生成类                                 | 1 days
@@ -24,3 +23,4 @@ RB树             | `Phalcon\Intrusive\Rbtree`          |  -                    
 B+tree存储       | `Phalcon\Storage\Btree`             |  -                                          | 1 weeks
 WiredTiger存储   | `Phalcon\Storage\WiredTiger`        |  -                                          | 1 weeks
 TCP Server       | `Phalcon\Server`                    |  -                                          | 1 weeks
+Yac              | `Phalcon\Cache\Backend\Yac`         |  -                                          | 1 days
