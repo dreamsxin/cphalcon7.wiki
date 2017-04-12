@@ -58,3 +58,24 @@ gdb php
 (gdb) run -S localhost:9090 -c /etc/php5/apache2/php.ini -t .
 (gdb) run -S localhost:9090 -t .
 ```
+
+## php-fpm 调试
+
+切换到 root 用户，开启 coredump 文件输出：
+
+```shell
+su -
+echo '/tmp/core-%e.%p' > /proc/sys/kernel/core_pattern
+echo 0 > /proc/sys/kernel/core_uses_pid
+ulimit -c unlimited
+```
+
+设置 `/etc/php-fpm.d/www.conf`
+
+```conf
+rlimit_core = unlimited
+```
+
+```shell
+gdb /path/to/php-fpm core.dump
+```
