@@ -1,4 +1,5 @@
 ```shell
-export ZEND_DONT_UNLOAD_MODULES=1
-valgrind --read-var-info=yes --error-exitcode=1 --fullpath-after= --track-origins=yes --leak-check=full  php test.php 
+export USE_ZEND_ALLOC=0 // 关闭这个，valgrind 才能正确跟踪
+export ZEND_DONT_UNLOAD_MODULES=1 // 开启这个，valgrind 才能正确显示所在代码
+valgrind --leak-check=full php ../unit-tests/test.php
 ```
