@@ -3,7 +3,6 @@
  Name            |  Class                              |  Details            	                     | Time required
 -----------------|-------------------------------------|---------------------------------------------|--------------
 Http Server      | `Phalcon\Server\Http`               |  解析数据到 $_POST、$_SERVER 等全局         | 5 weeks
-命令行选项       | `Phalcon\CLI\Option`                |  方便命令行程序设置与解析选项               | 1 weeks
 Socket 服务      | `Phalcon\Socket\Server`             |  强化                                       | 1 weeks
 图形基类         | `Phalcon\Graphics`                  |  图形生成类                                 | 1 days
 图形Imagick      | `Phalcon\Graphics\Adapter\Imagick`  |  -                                          | 1 weeks
@@ -15,8 +14,8 @@ Socket 服务      | `Phalcon\Socket\Server`             |  强化              
 已完成的功能：
 
 
- Name            |  Class                              |  Details            	                     | Time required
------------------|-------------------------------------|---------------------------------------------|--------------
+ Name            |  Class                              |  Details            	                     | Time consuming
+-----------------|-------------------------------------|---------------------------------------------|---------------
 进程通讯         | `Phalcon\Process\SharedMemory`      |  共享内存                                   | 1 weeks
 AVL树            | `Phalcon\Intrusive\Avltree`         |  -                                          | 1 weeks
 RB树             | `Phalcon\Intrusive\Rbtree`          |  -                                          | 1 weeks
@@ -24,3 +23,4 @@ B+tree存储       | `Phalcon\Storage\Btree`             |  -                   
 WiredTiger存储   | `Phalcon\Storage\WiredTiger`        |  -                                          | 1 weeks
 TCP Server       | `Phalcon\Server`                    |  -                                          | 1 weeks
 Yac              | `Phalcon\Cache\Backend\Yac`         |  -                                          | 1 days
+命令行选项       | `Phalcon\CLI\Options`               |  -                                          | 1 days
