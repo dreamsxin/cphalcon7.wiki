@@ -2,7 +2,7 @@
 
  Name            |  Class                              |  Details            	                     | Time required
 -----------------|-------------------------------------|---------------------------------------------|--------------
-Machine Learning  | `Phalcon\MLN\DLN`                    |  实现深度学习                              | 2 months
+Deep Learning    | `Phalcon\DeepLearning`             |  实现深度学习                              | 2 months
 Http Server      | `Phalcon\Server\Http`               |  解析数据到 $_POST、$_SERVER 等全局         | 5 weeks
 Socket 服务      | `Phalcon\Socket\Server`             |  强化                                       | 1 weeks
 图形基类         | `Phalcon\Graphics`                  |  图形生成类                                 | 1 days
