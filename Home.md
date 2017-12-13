@@ -17,4 +17,5 @@
 * [API](http://www.myleftstudio.com/api/)
 
 **其它**
+* [贡献指南（Contributing）](https://github.com/dreamsxin/cphalcon7/wiki/贡献指南（Contributing）)
 * [生成回溯跟踪（Generating a backtrace）](https://github.com/dreamsxin/cphalcon7/wiki/生成回溯跟踪（Generating-a-backtrace）)
