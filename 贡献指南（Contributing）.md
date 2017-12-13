@@ -1,5 +1,3 @@
-# 贡献指南（Contributing Guidelines）
-
 Phalcon7 是一个开源项目需要志愿者的支持。
 
 * 我们接受 bug 报告、新特性需求、PR 等方式的帮助。
