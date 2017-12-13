@@ -1,13 +1,25 @@
-# Contributing Guidelines
+# 贡献指南（Contributing Guidelines）
 
-Phalcon is an open source project and a volunteer effort.
+Phalcon7 是一个开源项目需要志愿者的支持。
 
-*We accept bug reports, new feature requests and pull requests only via GitHub*.
+* 我们接受 bug 报告、新特性需求、PR 等方式的帮助。
+* 我们对项目改进作出巨大贡献的给予一定的奖励。
 
-If you have a question about how to use Phalcon, please see the [support page](http://phalconphp.com/support).
+# Bug 报告指南
 
-If you have a change or new feature in mind, please fill an [NFR](https://github.com/phalcon/cphalcon/wiki/New-Feature-Request---NFR).
+为了使我们更容易复制和修复错误，请尝试将以下信息包含到您的 bug 报告中：
 
+* 你到底是怎么触发这个错误的？
+* 你期望得到什么
+* 究竟发生了什么？
+
+请提供任何可能有用的信息修复错误，比如：
+
+* Operating System 版本
+* PHP 版本
+* Phalcon 版本
+* 一个简短的能够重现问题的脚本
+* 任何其他独特的或具体的设置
 
 # Bug Reporting Guidelines
 
@@ -18,6 +30,7 @@ All bug reports are welcome. However, to make it easier for us to reproduce and 
   * what actually happened
 
 Please supply any information that may be useful in fixing the bug:
+
   * operating system
   * PHP version
   * Phalcon version
@@ -26,8 +39,7 @@ Please supply any information that may be useful in fixing the bug:
 
 If you are reporting a crash, please try to build Phalcon in the debug mode and try to get the backtrace.
 
-
-## How to Build Phalcon in Debug Mode
+## 构建 Debug 版本（How to Build Phalcon in Debug Mode）
 
 ```bash
 cd ext
@@ -37,8 +49,7 @@ make
 sudo make install
 ```
 
-
-## How to Generate Backtrace (Linux)
+## 生成生成回溯跟踪（How to Generate Backtrace）
 
 To generate a meaningful backtrace, please build Phalcon in the debug mode (see above).
 
@@ -60,7 +71,6 @@ The command should look like this:
 ```bash
 gdb /usr/bin/php /path/to/core
 ```
-
 or
 
 ```bash
@@ -68,7 +78,6 @@ gdb /usr/sbin/apache2 /path/to/core
 ```
 
 Then, at the gdb prompt, please type
-
 ```
 bt full
 ```
