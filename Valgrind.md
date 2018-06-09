@@ -14,3 +14,13 @@ export USE_ZEND_ALLOC=0
 export ZEND_DONT_UNLOAD_MODULES=1
 valgrind --leak-check=full php ../unit-tests/test.php
 ```
+* php-fpm
+
+想使用 valgrind 分析 `php-fpm` 可以通过修改 `php-fpm` 启动脚本，在启动脚本中增加环境变量以及修改原来的启动命令，修改如下:
+
+```shell
+export USE_ZEND_ALLOC=0
+
+php_fpm_BIN="/usr/local/php/bin/php-fpm"
+php_fpm_BIN="valgrind --log-file=/home/reeze/valgrind-log/%p.log /usr/local/php/bin/php-fpm"
+```
