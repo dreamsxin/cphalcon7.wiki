@@ -13,7 +13,6 @@
 
 **文档**
 * [文档](http://www.myleftstudio.com/)
-* [入门](https://github.com/dreamsxin/cphalcon7/blob/develop/docs/Phalcon.md)
 * [API](http://www.myleftstudio.com/api/)
 
 **其它**
