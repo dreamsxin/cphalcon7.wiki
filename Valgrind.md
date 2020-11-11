@@ -2,17 +2,6 @@ Valgrind 是一个动态分析工具构建框架，可以用来分析程序的�
 
 支持很多工具：memcheck，addrcheck，cachegrind，Massif，helgrind和Callgrind等。在运行Valgrind时，你必须指明想用的工具,如果省略工具名，默认运行memcheck。
 
-```txt
---log-file 报告文件名。如果没有指定，输出到stderr。
---tool=memcheck 指定Valgrind使用的工具。Valgrind是一个工具集，包括Memcheck、Cachegrind、Callgrind等多个工具。memcheck是缺省项。
---leak-check 指定如何报告内存泄漏（memcheck能检查多种内存使用错误，内存泄漏是其中常见的一种），可选值有:
-
-    no 不报告
-    summary 显示简要信息，有多少个内存泄漏。summary是缺省值。
-    yes 和 full 显示每个泄漏的内存在哪里分配。
-
-show-leak-kinds 指定显示内存泄漏的类型的组合。类型包括definite, indirect, possible,reachable。也可以指定all或none。缺省值是definite,possible。
-```
 我们大部分的时候使用的是Web模式，这时的调试相对麻烦一些。
 
 由于我们需要发现PHP的内存泄漏，根据前面的章节我们知道 PHP 的内存分配是有一个内存池的， 也就是说，并不是每次 `emalloc` 都会向操作系统申请内存，如果池有足够的内存的话是会从池里进行分配的， 而 valgrind 分析内存泄漏依赖的是内存的实际分配和实际释放之间的关系，它会记下所有的 `malloc` 调用和 `free` 调用，如果出现不匹配的情况，那么就是发生了内存泄漏，所以在这种情况 下我们需要将PHP的内存管理功能关闭才能不影响到我们的分析。
@@ -39,6 +28,20 @@ export USE_ZEND_ALLOC=0
 
 php_fpm_BIN="/usr/local/php/bin/php-fpm"
 php_fpm_BIN="valgrind --log-file=/home/reeze/valgrind-log/%p.log /usr/local/php/bin/php-fpm"
+```
+
+## 参数
+
+```txt
+--log-file 报告文件名。如果没有指定，输出到stderr。
+--tool=memcheck 指定Valgrind使用的工具。Valgrind是一个工具集，包括Memcheck、Cachegrind、Callgrind等多个工具。memcheck是缺省项。
+--leak-check 指定如何报告内存泄漏（memcheck能检查多种内存使用错误，内存泄漏是其中常见的一种），可选值有:
+
+    no 不报告
+    summary 显示简要信息，有多少个内存泄漏。summary是缺省值。
+    yes 和 full 显示每个泄漏的内存在哪里分配。
+
+show-leak-kinds 指定显示内存泄漏的类型的组合。类型包括definite, indirect, possible,reachable。也可以指定all或none。缺省值是definite,possible。
 ```
 
 ## 错误类型
@@ -136,3 +139,4 @@ memcheck跟踪所有malloc()/new()分配的堆块，所以它能在程序退出�
 - Possibly lost： 有interior-pointer指向缓存，从root-set能到达这些指针。因为memcheck不能判断interior-pointer是否lost，所以需要用户排除。
 
 所以实际上只要关心definitely lost和possible lost就可以了。
+缺省值 `-show-leak-kinds=definite,possible`
