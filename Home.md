@@ -5,8 +5,11 @@
 
 感谢那些帮助过 Phalcon && Phalcon7 的人，随着时光流逝，害怕忘记自己内心的这份感动，所以将记忆铭刻於此。
 
-**QQ VIP 群号**
+**QQ 群**
 * 9970484
+
+**项目接洽**
+QQ 176013762
 
 **常用链接**
 * [BUG提交](https://github.com/dreamsxin/cphalcon7/issues)
